@@ -81,12 +81,14 @@ deployment, key management, data governance, auditor access, network governance,
 
 # Official references :
 https://docs.rayls.com/docs/rayls-private-networks
+
 https://docs.rayls.com/docs/private-network-architecture
+
 https://docs.rayls.com/docs/private-network-roles
 
 this comparison table defines their functionality
 
-image here 
+![Rayls independent testing comparison](./WhatsApp%20Image%202026-12-06%20at%209.48.05%20AM%20(1).jpeg)
 
 ## How a Private EVM Blockchain Works
 To understand how a private EVM environment behaves, I conducted an independent transaction experiment using the Rayls Sovereign local environment.
@@ -130,8 +132,11 @@ The experiment demonstrates observed participant-specific visibility through the
 
 # Sources and experiment records:
 Rayls Sovereign CLI: https://github.com/raylsnetwork/rayls-sovereign-cli
+
 Rayls local installation documentation: https://docs.rayls.com/docs/installing-a-private-network
+
 Transaction 02 report: https://github.com/Abasiekemeobot120/rayls-private-evm-independent-testing/blob/main/transactions/transaction-02.md
+
 Main research repository: https://github.com/Abasiekemeobot120/rayls-private-evm-independent-testing
 
 ## Factors Financial Institutions Should Consider When Choosing a Private EVM Blockchain
@@ -165,8 +170,11 @@ Our Sovereign experiment also highlights why institutions should test these assu
 
 # Further technical references:
 https://docs.besu-eth.org/private-networks/concepts/permissioning
+
 https://docs.zksync.io/zk-stack/prividium/architecture
+
 https://docs.rayls.com/docs/private-network-roles
+
 https://docs.rayls.com/docs/private-network-architecture
 
 ## Practical Steps an Institution Should Follow Before Choosing
