@@ -2,8 +2,6 @@
 
 
 
-## What Is a Private EVM Blockchain?
-
 ![Research comparison infographic](./WhatsApp%20Image%202026-12-06%20at%209.48.04%20AM.jpeg)
 
 A private EVM blockchain is a permissioned blockchain that uses the Ethereum Virtual Machine (EVM) to execute smart contracts while restricting who can participate in the network and access its data.
