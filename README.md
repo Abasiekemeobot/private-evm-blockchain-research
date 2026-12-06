@@ -25,7 +25,9 @@ One important point: permissioning does not automatically make transaction data 
 
 # Sources :
 https://docs.besu-eth.org/private-networks/concepts/permissioning
+
 https://docs.zksync.io/zk-stack/prividium/architecture
+
 https://docs.rayls.com/docs/rayls-private-networks
 
 ## Who Offers Private EVM Blockchain Infrastructure?
@@ -44,8 +46,11 @@ validator governance, node access, data visibility, privacy integration and infr
 
 # Official references :
 https://besu-eth.org/
+
 https://docs.besu-eth.org/private-networks
+
 https://docs.besu-eth.org/private-networks/concepts/permissioning
+
 https://www.lfdecentralizedtrust.org/blog/sunsetting-tessera-and-simplifying-hyperledger-besu
 
 # ZKsync Prividium
@@ -62,7 +67,9 @@ data availability, operator trust, permissioning, auditor access, Ethereum settl
 
 # Official references:
 https://docs.zksync.io/zk-stack/prividium/overview
+
 https://docs.zksync.io/zk-stack/prividium/architecture
+
 https://docs.zksync.io/zk-stack/prividium/permissions-overview
 
 # Rayls Sovereign
@@ -198,8 +205,11 @@ A technical demonstration is a useful starting point, but production selection r
 
 # Further references:
 https://docs.besu-eth.org/private-networks
+
 https://docs.zksync.io/zk-stack/prividium/overview
+
 https://docs.rayls.com/docs/a-warm-introduction-rayls-sovereign
+
 https://docs.rayls.com/docs/running-a-private-network
 
 ## Where Rayls Fits
@@ -223,8 +233,11 @@ For Rayls Private Networks, the network operator also has a defined oversight ro
 
 # Official references:
 https://docs.rayls.com/docs/a-warm-introduction-rayls-sovereign
+
 https://docs.rayls.com/docs/rayls-private-networks
+
 https://docs.rayls.com/docs/enygma-public
+
 https://docs.rayls.com/docs/enygma-privacy-and-auditing
 
 ## Privacy Behaviour Observed on Enygma Public
@@ -252,7 +265,8 @@ successful
 1,513,984
 # - Effective gas price:
 48 Gwei
-here
+
+![Additional private EVM research illustration](./WhatsApp%20Image%202026-12-06%20at%209.48.04%20AM%20(1).jpeg)
 
 # The public transaction record exposed several details:
 
@@ -276,10 +290,15 @@ The experiment therefore provides evidence of successful transaction execution a
 
 # Sources and evidence:
 Transaction explorer: https://testnet-explorer.rayls.com/tx/0x97e7f9961ae305982547e13efae72ce68a30e3a6ce140916ed404c5f8895c2aa
+
 Transaction 01 technical report: https://github.com/Abasiekemeobot120/rayls-private-evm-independent-testing/blob/main/transactions/transaction-01.md
+
 Enygma Public documentation: https://docs.rayls.com/docs/enygma-public
+
 How Enygma Public works: https://docs.rayls.com/docs/how-enygma-public-works
+
 Who sees what in Enygma Public: https://docs.rayls.com/docs/enygma-public-who-sees-what
+
 Rayls Enygma source repository: https://github.com/raylsnetwork/Enygma
 
 ## Institutional Use and Testing of Rayls
@@ -297,6 +316,7 @@ This is a reported production use case, not an independent performance audit. Th
 
 # Official sources:
 https://www.rayls.com/case-studies/nuclea
+
 https://www.rayls.com/blog/nuclea-rayls-ama-recap
 
 # Banco Central do Brasil : Drex pilot
@@ -313,6 +333,7 @@ The Drex work was a pilot, not evidence that all participating institutions depl
 
 # Official sources:
 https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex
+
 https://www.rayls.com/case-studies/banco-central-do-brasil
 
 # XP : USDXP stablecoin
@@ -323,6 +344,7 @@ This is an example of an established financial services company using Rayls infr
 
 # Official source:
 https://www.rayls.com/products/sovereign
+
 https://www.rayls.com/what-is-rayls
 
 These examples provide different types of institutional evidence: Núclea’s reported production use, the Drex pilot involving multiple financial institutions, and XP’s USDXP issuance. They should not be treated as identical deployments or as independent proof of every privacy and security property of Rayls.
@@ -330,7 +352,7 @@ These examples provide different types of institutional evidence: Núclea’s re
 ## Observed Experience from Independent Testing
 Two experiments were conducted to examine different parts of Rayls infrastructure.
 
-here
+![Additional research infographic](./WhatsApp%20Image%202026-12-06%20at%209.48.05%20AM%20(2).jpeg)
 
 The experiments support two different discussions:
 
@@ -348,6 +370,7 @@ https://github.com/Abasiekemeobot120/rayls-private-evm-independent-testing
 
 # Individual experiment records
 Transaction 01 Enygma Public: https://github.com/Abasiekemeobot120/rayls-private-evm-independent-testing/blob/main/transactions/transaction-01.md
+
 Transaction 02 Rayls Sovereign: https://github.com/Abasiekemeobot120/rayls-private-evm-independent-testing/blob/main/transactions/transaction-02.md
 
 ## Limitations
@@ -361,6 +384,7 @@ The results should therefore be read as observations from two specific experimen
 
 # Supporting records:
 https://docs.rayls.com/docs/private-network-roles
+
 https://docs.rayls.com/docs/enygma-public-who-sees-what
 
 ## Conclusion
@@ -374,9 +398,13 @@ The technology description is only the starting point. Institutions should verif
 
 # Further reading:
 https://docs.besu-eth.org/private-networks
+
 https://docs.zksync.io/zk-stack/prividium/architecture
+
 https://docs.rayls.com/docs/a-warm-introduction-rayls-sovereign
+
 https://docs.rayls.com/docs/private-network-roles
+
 https://github.com/Abasiekemeobot120/rayls-private-evm-independent-testing
 
 ## Frequently Asked Questions
