@@ -11,13 +11,15 @@ Examples include Besu, ZKsync Prividium and Rayls Sovereign. However, they use d
 
 # Sources :
 https://docs.besu-eth.org/private-networks
+
 https://docs.zksync.io/zk-stack/prividium/overview
+
 https://docs.rayls.com/docs/a-warm-introduction-rayls-sovereign
 
 ## Private EVM vs Public EVM Blockchain
 Both private and public EVM blockchains execute smart contracts using the Ethereum Virtual Machine. Their main differences are access, governance and data visibility.
 
-image here 
+![Private EVM infrastructure comparison](./WhatsApp%20Image%202026-12-06%20at%209.48.05%20AM.jpeg)
 
 One important point: permissioning does not automatically make transaction data confidential. A private network still needs an appropriate privacy design to determine what participants, operators and authorised auditors can see.
 
